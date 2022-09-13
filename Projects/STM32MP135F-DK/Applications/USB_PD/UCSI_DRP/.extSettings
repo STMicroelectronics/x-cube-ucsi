@@ -1,0 +1,11 @@
+[ProjectFiles]
+HeaderPath=..\..\..\..\..\..\Drivers\BSP\STM32G0xx_Nucleo;..\..\..\..\..\..\Drivers\BSP\USBPD-TCPP0203;..\..\..\..\..\..\Drivers\BSP\Components\tcpp0203;..\..\..\..\..\..\Middlewares\ST\STM32_USBPD_Library\UCSI
+[Others]
+Define=TCPP0203_SUPPORT
+HALModule=
+[Groups]
+Doc=../README.md;
+Application/User=../Src/usbpd_ucsi_if.c;
+Drivers/BSP/USBPD-TCPP0203=../../../../../../Drivers/BSP/USBPD-TCPP0203/usbpd-tcpp0203_usbpd_pwr.c;../../../../../../Drivers/BSP/USBPD-TCPP0203/usbpd-tcpp0203_bus.c;
+Drivers/BSP/Components=../../../../../../Drivers/BSP/Components/tcpp0203/tcpp0203.c;../../../../../../Drivers/BSP/Components/tcpp0203/tcpp0203_reg.c;
+Middlewares/UCSI=../../../../../../Middlewares/ST/STM32_USBPD_Library/UCSI/ppm.c;../../../../../../Middlewares/ST/STM32_USBPD_Library/UCSI/usbpd_ucsi_ppm.c;
